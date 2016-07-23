@@ -5,8 +5,6 @@ Im Folgenden wird die Verwendung von Tabs und Infos beschrieben
 ```php
 <?php
 
-include("vendor/autoload.php");
-
 use Drips\Debugbar\Debugbar;
 
 Debugbar::on("create", function($debugbar){

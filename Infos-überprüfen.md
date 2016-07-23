@@ -12,6 +12,7 @@ foreach($infos as $info){
 
 ```php
 <?php
+
 $info = $debugbar->getInfo("currentdate");
 var_dump($info);
 ```
@@ -33,6 +34,7 @@ if($debugbar->hasInfo($name)){
 
 ```php
 <?php
+
 if($debugbar->hasInfos()){
  // Es sind bereits Infos registriert
 } else {

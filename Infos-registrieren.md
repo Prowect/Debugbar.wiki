@@ -3,6 +3,8 @@
 ```php
 <?php
 
+use Drips\Debugbar\Debugbar;
+
 Debugbar::on("create", function($debugbar){
     $debugbar->registerInfo("currentdate", date("d.m.Y"));
 });

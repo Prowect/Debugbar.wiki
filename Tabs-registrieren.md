@@ -7,6 +7,8 @@ Die Ausgabe muss als String übergeben werden.
 ```php
 <?php
 
+use Drips\Debugbar\Debugbar;
+
 Debugbar::on("create", function($debugbar){
     $buffer = new Drips\Utils\Outputbuffer;
     $buffer->start();
@@ -24,6 +26,8 @@ echo Debugbar::getInstance();
 ```php
 <?php
 
+use Drips\Debugbar\Debugbar;
+
 Debugbar::on("create", function($debugbar){
     $debugbar->registerInfo("currentdate", date("d.m.Y"));
     $debugbar->registerInfo("currentweek", date("W"));
@@ -39,8 +43,9 @@ echo Debugbar::getInstance();
 ```php
 <?php
 
-Debugbar::on("create", function($debugbar){
-    
+use Drips\Debugbar\Debugbar;
+
+Debugbar::on("create", function($debugbar){ 
     $debugbar->appendTab("test", "<h1>Works!</h1>");
 });
 

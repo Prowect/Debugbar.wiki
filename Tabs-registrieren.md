@@ -33,3 +33,18 @@ echo Debugbar::getInstance();
 ```
 
 > erzeugt neuen Tab mit aktuellem Datum
+
+
+
+```php
+<?php
+
+Debugbar::on("create", function($debugbar){
+    
+    $debugbar->appendTab("test", "<h1>Works!</h1>");
+});
+
+echo Debugbar::getInstance();
+```
+
+> appendTab: Inhalt wird an bestehende Tabs angehängt

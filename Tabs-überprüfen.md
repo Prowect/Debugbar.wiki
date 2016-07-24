@@ -2,10 +2,10 @@
 ```php
 <?php
 
-    $tabs = $debugbar->getTabs();
-    foreach($tabs as $tab){
-        var_dump($tab);
-    }
+$tabs = $debugbar->getTabs();
+foreach($tabs as $tab){
+    var_dump($tab);
+}
 ```
 >  gibt alle registrierten Tabs aus
 
